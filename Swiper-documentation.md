@@ -1,5 +1,3 @@
-# Getting Started With Swiper Slider
-
 ## Installation
 
 There are few options on how to include/import Swiper into your project:
