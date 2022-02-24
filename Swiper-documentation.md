@@ -9,7 +9,7 @@ There are few options on how to include/import Swiper into your project:
 <script src="https://unpkg.com/swiper@7.4.1/swiper-bundle.min.js"></script>
 ```
 
-### Include UNDP specific Swiper CSS and Js
+### Include UNDP specific Swiper CSS and JS
 
 In addition to Swiper's Core CSS styles, we may need to add some custom styles to set Swiper custom carousels.
 
